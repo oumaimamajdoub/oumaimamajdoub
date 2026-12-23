@@ -1,30 +1,20 @@
-<div>
-<h1>Oumaima Majdoub</h1>
-<p>Welcome to my GitHub profile! I am a software developer with a passion for building innovative and useful applications. I have experience with a variety of programming languages and frameworks, and enjoy tackling complex problems and finding creative solutions.</p>
+# Oumaima Majdoub
 
-<p>On this profile, you can find a selection of projects that I have worked on, ranging from web applications to data analysis tools. Feel free to browse my repositories and leave feedback or suggestions.</p>
+Ingénieure en génie logiciel, diplômée d'ESPRIT. J'ai travaillé chez EFT sur une application web pour juristes, avec Angular et Spring Boot.
 
-<p>I am always looking for new opportunities to learn and collaborate, so don't hesitate to reach out if you have any questions or would like to work together on a project.</p>
+**À la recherche d'un CDI en France : développeuse full stack Java / Angular.**
 
-<p>Thanks for visiting!</p>
-<h2>Skills</h2>
-<ul>
-<li>Python</li>
-<li>Java</li>
-<li>Symfony</li>
-<li>SQL</li>
-<li>Spring Boot</li>
-<li>laravel</li>
-</ul>
+## Projet du moment
 
-<h2>GitHub Analytics</h2>
+**[Facture IA](https://github.com/oumaimamajdoub/facture-ia)** : un agent IA qui contrôle des factures et explique leurs erreurs en français. Java, Spring Boot, Python, Docker.
 
-![Anurag's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=oumaimamajdoub&show_icons=true&theme=dark#gh-dark-mode-only)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=oumaimamajdoub&layout=compact&theme=dark#gh-dark-mode-only)
+## Compétences
 
-<h2>Contact</h2>
+- **Back-end :** Java, Spring Boot, Quarkus, Python, SQL
+- **Front-end :** Angular, Vue.js
+- **Tests :** JUnit, Jest, Cypress
+- **DevOps :** Docker, Kubernetes, Jenkins
 
-<ul>
-  <li>Email: oumaima.majdoub@esprit.tn</li>
-  <li>LinkedIn: <a href="https://www.linkedin.com/in/oumaima-majdoub-4027111b6">Oumaima Majdoub</a></li>
-</ul>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/oumaima-majdoub-4027111b6)
