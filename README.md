@@ -6,7 +6,7 @@ Ingénieure en génie logiciel, diplômée d'ESPRIT. J'ai travaillé chez EFT su
 
 ## Projet du moment
 
-**[Facture IA](https://github.com/oumaimamajdoub/facture-ia)** : un agent IA qui contrôle des factures et explique leurs erreurs en français. Java, Spring Boot, Python, Docker.
+**[Facture IA](https://github.com/oumaimamajdoub/facture-ia)** : une application qui contrôle des factures électroniques (TVA, SIREN, totaux), avec un agent IA qui explique les erreurs trouvées. Angular, Java, Spring Boot, PostgreSQL, Python, Docker.
 
 ## Projet d'équipe
 
